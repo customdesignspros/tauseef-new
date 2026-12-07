@@ -246,6 +246,7 @@ nav a[aria-current="location"]:not(.btn) {
   }
   .hero > img {
     height: 255px;
+    height: auto;
     min-height: 0;
     object-position: center 27%;
   }
@@ -896,11 +897,14 @@ footer p {
 }
 
 @media (max-width: 575px) {
-nav{ gap: 0 5px; }
-nav .btn{ min-height:38px; padding:6px 10px; }
-nav a{ font-size:14px; }
+.hero h1 { font-size:60px; }
+nav{ gap:0 4px; padding-bottom: 10px; }
+nav .btn{ min-height:32px; padding:2px 6px; font-size:13.5px; margin:0; }
+nav a{ font-size:13.5px; padding: 12px 4px; }
 
-
+header .frame {
+  gap: 0 7px; width: calc(100% - 10px);
+}
 
 }
 
