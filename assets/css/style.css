@@ -894,6 +894,17 @@ footer p {
     gap: 4px 20px;
   }
 }
+
+@media (max-width: 575px) {
+nav{ gap: 0 5px; }
+nav .btn{ min-height:38px; padding:6px 10px; }
+nav a{ font-size:14px; }
+
+
+
+}
+
+
 @media (max-width: 360px) {
   .mast {
     gap: 8px;
@@ -910,6 +921,9 @@ footer p {
     padding-inline: 8px;
   }
 }
+
+
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
