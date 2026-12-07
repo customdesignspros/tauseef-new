@@ -1,7 +1,7 @@
 ﻿/* The mobile menu enhances a navigation that also works without JavaScript. */
 (() => {
   const button = document.querySelector(".menu-toggle");
-  const navigation = document.getElementById("primary-nav");
+  const navigation = document.getElementById("primary-navs");
   if (!button || !navigation) return;
   document.documentElement.classList.add("js");
   button.hidden = false;

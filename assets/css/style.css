@@ -291,6 +291,7 @@ nav a[aria-current="location"]:not(.btn) {
 .story-copy .lead {
   font-size: 21px;
   line-height: 1.5;
+  font: normal 24px/1.38 Georgia;
 }
 .story-facts {
   position: sticky;
@@ -641,6 +642,10 @@ footer p {
   color: var(--ink);
 }
 
+
+.mast .h-logo{ max-width:166px; }
+
+
 @media (max-width: 1080px) {
   .frame {
     width: calc(100% - 64px);
@@ -699,6 +704,10 @@ footer p {
     min-height: 64px;
     font-size: 19px;
     gap: 12px;
+
+    display: inline-block;
+  width: 100%;
+  text-align: center;
   }
   .mon {
     width: 32px;
@@ -722,7 +731,17 @@ footer p {
     flex-wrap: wrap;
     gap: 0 24px;
     padding-bottom: 20px;
+
+    text-align: center;
+    justify-content: center;
   }
+
+.frame .story-copy{ order:2; }
+.frame .story-facts{ order:1; background:#E5EECB; color:#104A36; }
+.frame .story-facts .stat b{ color:#104A36; }
+
+
+
   .js nav {
     display: none;
   }
